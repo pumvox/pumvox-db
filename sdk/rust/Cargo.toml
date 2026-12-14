@@ -1,0 +1,19 @@
+[package]
+name = "pumvox"
+version = "0.1.0"
+edition = "2021"
+description = "Read any pumpfun coin the way Pumvox films it: the four screens, the reel of real trades, the cast worked out from them and the funders behind the top holders."
+license = "MIT"
+repository = "https://github.com/pumvox/pumvox-db"
+homepage = "https://github.com/pumvox/pumvox-db#readme"
+keywords = ["solana", "pumpfun", "trades", "wallets", "cli"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip reads every price and size to the same bits JavaScript's JSON.parse gives, so sums match the site's
+serde_json = { version = "1", features = ["float_roundtrip"] }
+ureq = { version = "2", features = ["json"] }
+
+[[bin]]
+name = "pumvox"
+path = "src/main.rs"
