@@ -1,0 +1,51 @@
+{
+  "name": "@pumvox/sdk",
+  "version": "0.1.0",
+  "description": "Read any pumpfun coin the way Pumvox films it: the four screens, the reel of real trades, the cast worked out from them and the funders behind the top holders.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "pumvox": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test test/cast.test.mjs test/client.test.mjs test/funders.test.mjs test/film.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "solana",
+    "pumpfun",
+    "memecoin",
+    "trades",
+    "wallets",
+    "cast",
+    "holders",
+    "funders",
+    "voxel",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pumvox/pumvox-db.git",
+    "directory": "sdk/typescript"
+  },
+  "homepage": "https://github.com/pumvox/pumvox-db#readme"
+}
