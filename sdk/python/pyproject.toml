@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pumvox"
+version = "0.1.0"
+description = "Read any pumpfun coin the way Pumvox films it: the four screens, the reel of real trades, the cast worked out from them and the funders behind the top holders."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["solana", "pumpfun", "memecoin", "trades", "wallets", "cast", "holders", "funders", "voxel", "cli"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/pumvox/pumvox-db"
+Source = "https://github.com/pumvox/pumvox-db/tree/main/sdk/python"
+
+[project.scripts]
+pumvox = "pumvox.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pumvox"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
